@@ -5,7 +5,7 @@ function App() {
     <div>
 
       <Dynamic/>
-
+myna
     </div>
   );
 }
